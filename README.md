@@ -1,92 +1,72 @@
 # EXP-2
 
-## EXPERIMENT NO. 2 — OCC AND LOAD CHARACTERISTICS OF A D.C. SHUNT GENERATOR
+EXPT NO: 2 OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-### AIM
+Aim:
 
-To conduct the open-circuit and load tests on a separately excited generator and obtain its characteristics.
+To conduct load test on separately excited generators and obtain the characteristics.
 
-### APPARATUS REQUIRED
+Apparatus Required:
 
-Example meter ranges; verify them against the actual lab equipment.
-
-1. Voltmeter (0–250 V), MC type — 1
-2. Ammeter (0–3 A), MC type — 1
-3. Ammeter (0–6 A), MC type — 1
-4. Field rheostat, wire-wound — 1
-5. Load rheostat, wire-wound — 1
+1. Voltmeter — range (0–250 V), MC type, quantity 1 (example range)
+2. Ammeter — range (0–3 A), MC type, quantity 1 (example range)
+3. Ammeter — range (0–6 A), MC type, quantity 1 (example range)
+4. Rheostat — wire-wound, quantity 1
+5. Rheostat — wire-wound, quantity 1
 6. Connecting wires — as required
 
-### FUSE RATING CALCULATION
+Fuse rating calculation for field and armature:
 
-**No-load test:** 10% of rated current (full-load current).
+No-load test:
 
-**Load test:** 125% of rated current (full-load current).
+10% of rated current (full-load current)
 
-### PRECAUTIONS
+Load test:
 
-1. Keep the motor-side field rheostat at minimum resistance.
-2. Keep the generator-side field rheostat at maximum resistance.
-3. Keep the starter in the OFF position before switching on the supply.
-4. Keep the DPST switch open before starting the motor.
+125% of rated current (full-load current)
 
-### PROCEDURE
+Precautions
 
-#### Open-Circuit Test
+1. Motor-side field rheostat should be kept at minimum resistance position.
+2. Generator-side field rheostat should be kept at maximum resistance position.
+3. Starter should be in OFF position before switching on the supply.
+4. The DPST switch must be kept open.
 
-1. Make the connections according to the circuit diagram.
-2. Start the motor using the three-point starter.
-3. With the generator disconnected from the load, adjust the motor speed to its rated value using the motor field rheostat.
-4. Vary the generator field rheostat gradually and record the open-circuit voltage and corresponding field current up to 125% of the generator's rated voltage.
-5. Return the rheostats to their initial positions and switch off the motor using DPST switch 1.
+Procedure for open-circuit test
 
-#### Load Test
+Procedure
 
-1. Make the connections according to the circuit diagram.
-2. Start the prime mover using the three-point starter. Keep the generator disconnected from the load and bring it to rated speed.
-3. Vary the generator field rheostat until the rated generator voltage is obtained.
-4. Record the ammeter and voltmeter readings at no load.
-5. Close DPST switch 2 and record readings for different loads up to the rated current.
-6. Return the load to its initial position after recording the readings.
-7. Return the rheostats to their initial positions and switch off the motor using DPST switch 1.
+1. Connections are made according to the circuit diagram.
+2. Start the motor with the three-point starter.
+3. Adjust the motor speed to its rated value using the motor field rheostat while the generator is disconnected from the load by DPST switch 2.
+4. Vary the generator field rheostat gradually and record the open-circuit voltage (Eo) and corresponding field current (If) up to 125% of the generator's rated voltage.
+5. Return all rheostats to their initial positions and switch off the motor using DPST switch 1.
 
-### CIRCUIT DIAGRAMS
+Procedure for Load test:
 
-#### Open-Circuit Test
+1. Connections are made according to the circuit diagram.
+2. Start the prime mover with the three-point starter and bring it to rated speed while the generator is disconnected from the load by DPST switch 2.
+3. Vary the generator field rheostat gradually until the rated voltage (Eg) is obtained.
+4. Observe the ammeter and voltmeter readings at no-load condition.
+5. Close DPST switch 2 and observe readings for different loads up to the rated current.
+6. Return the load to its initial position after recording all readings.
+7. Return all rheostats to their initial positions and switch off the motor using DPST switch 1.
 
-<!-- Circuit diagram image will be added later. -->
-
-#### Load Test
-
-<!-- Circuit diagram image will be added later. -->
-
-### CALCULATION
-
-#### Open-Circuit Test
+Tabulation for Open Circuit Test:
 
 
-
-#### Load Test
-
+Tabulation for Load Test:
 
 
-### TABULATION
-
-#### Open-Circuit Test
+Model graph:
 
 
-
-#### Load Test
-
+Open circuit characteristics:
 
 
-### CHARACTERISTICS / GRAPHS
-
-<!-- Notes and graph images will be added later. -->
-
-### RESULT
+Load Characteristics:
 
 
-
+Result:
 
 
