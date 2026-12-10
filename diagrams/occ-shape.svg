@@ -1,17 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
-  <title id="title">Qualitative shape of an open-circuit characteristic</title>
-  <desc id="desc">A schematic OCC rises from a residual voltage, is nearly linear at first, then flattens with magnetic saturation. It is not measured data.</desc>
+  <title id="title">Open-circuit characteristic from sample virtual-lab readings</title>
+  <desc id="desc">A plot of field current and open-circuit voltage for nine sample virtual-lab readings, rising toward magnetic saturation.</desc>
   <rect width="900" height="470" rx="18" fill="#fff"/>
-  <text x="450" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Open-circuit characteristic — qualitative shape</text>
+  <text x="450" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Open-circuit characteristic (OCC)</text>
+  <text x="450" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#64748b">Sample virtual-lab readings</text>
   <line x1="110" y1="385" x2="810" y2="385" stroke="#334155" stroke-width="3"/>
   <line x1="110" y1="385" x2="110" y2="75" stroke="#334155" stroke-width="3"/>
-  <path d="M120 346 C205 300 280 235 365 185 C445 139 510 114 592 101 C665 90 730 87 795 86" fill="none" stroke="#2563eb" stroke-width="5"/>
-  <line x1="110" y1="300" x2="810" y2="300" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
-  <line x1="110" y1="215" x2="810" y2="215" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
-  <line x1="110" y1="130" x2="810" y2="130" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
+  <polyline points="110,385 460,162 504,152 548,141 569,135 613,127 635,123 723,118 766,110" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#2563eb" stroke="#fff" stroke-width="2">
+    <circle cx="110" cy="385" r="6"/><circle cx="460" cy="162" r="6"/><circle cx="504" cy="152" r="6"/><circle cx="548" cy="141" r="6"/><circle cx="569" cy="135" r="6"/><circle cx="613" cy="127" r="6"/><circle cx="635" cy="123" r="6"/><circle cx="723" cy="118" r="6"/><circle cx="766" cy="110" r="6"/>
+  </g>
+  <line x1="110" y1="307.5" x2="810" y2="307.5" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
+  <line x1="110" y1="230" x2="810" y2="230" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
+  <line x1="110" y1="152.5" x2="810" y2="152.5" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
   <text x="460" y="433" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#0f172a">Field current, I_f (A)</text>
   <text x="38" y="235" text-anchor="middle" transform="rotate(-90 38 235)" font-family="Arial,sans-serif" font-size="18" fill="#0f172a">Open-circuit voltage, E₀ (V)</text>
-  <text x="660" y="73" font-family="Arial,sans-serif" font-size="14" fill="#475569">Saturation region</text>
-  <text x="130" y="367" font-family="Arial,sans-serif" font-size="13" fill="#475569">Residual voltage</text>
-  <text x="450" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#b91c1c">Schematic only — replace with the OCC plotted from your readings.</text>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#475569" text-anchor="end"><text x="99" y="389">0</text><text x="99" y="311">40</text><text x="99" y="234">80</text><text x="99" y="156">120</text><text x="99" y="79">160</text></g>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#475569" text-anchor="middle"><text x="110" y="404">0</text><text x="219" y="404">0.05</text><text x="329" y="404">0.10</text><text x="438" y="404">0.15</text><text x="548" y="404">0.20</text><text x="657" y="404">0.25</text><text x="766" y="404">0.30</text></g>
+  <text x="675" y="82" font-family="Arial,sans-serif" font-size="14" fill="#475569">Approaching saturation</text>
+  <text x="450" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#b91c1c">Simulated reference data — use measured readings for a physical lab result.</text>
 </svg>

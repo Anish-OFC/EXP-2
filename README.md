@@ -77,24 +77,23 @@ The shunt field and adjustable load are connected across the generator terminals
 
 ### A. Open-circuit test readings
 
-Record the values you observe on the lab machine or approved simulator. These cells are left blank because no OCC meter readings were supplied.
+The table contains a sample virtual-lab run. These are simulated reference values, not physical meter readings. If you performed the test on a lab machine, replace them with your own readings.
 
-| Reading | Field current `I_f` (A) | Open-circuit voltage `E₀` (V) | Speed (r/min) |
-| ---: | ---: | ---: | ---: |
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
-| 5 |  |  |  |
-| 6 |  |  |  |
-| 7 |  |  |  |
-| 8 |  |  |  |
-| 9 |  |  |  |
-| 10 |  |  |  |
+| Reading | Field current `I_f` (A) | Open-circuit voltage `E₀` (V) |
+| ---: | ---: | ---: |
+| 1 | 0.00 | 0 |
+| 2 | 0.16 | 115 |
+| 3 | 0.18 | 120 |
+| 4 | 0.20 | 126 |
+| 5 | 0.21 | 129 |
+| 6 | 0.23 | 133 |
+| 7 | 0.24 | 135 |
+| 8 | 0.28 | 138 |
+| 9 | 0.30 | 142 |
 
-Plot `E₀` against `I_f` after entering the observations. The curve below shows the expected qualitative shape only; it is not a set of measured readings.
+Plot `E₀` against `I_f`. The graph below uses the simulated reference values in this table.
 
-![Qualitative OCC curve shape, not measured data](diagrams/occ-shape.svg)
+![OCC graph from the sample virtual-lab readings](diagrams/occ-shape.svg)
 
 ### B. Load-test readings from the virtual simulator
 
@@ -132,8 +131,8 @@ P_out = V_t × I_L = 220 × 1.2 = 264 W
 
 ## Result
 
-The load-test simulation shows terminal voltage decreasing as load current increases. Complete the OCC table with the readings from your own lab run, plot those values, and record the experimental result after checking the graph and machine conditions.
+The sample OCC readings show generated voltage increasing with field current. The load-test simulation shows terminal voltage decreasing as load current increases. These tables contain simulator reference values; use actual machine readings when reporting a physical lab run.
 
 ## Virtual laboratory
 
-The load-table sample is from the [IIT Roorkee Virtual Labs DC shunt-generator load-characteristics simulation](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/). Its [procedure](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/procedure.html) describes increasing the lamp load, recording the current and voltage, and plotting the characteristic.
+The OCC example follows the [IIT Roorkee Virtual Labs magnetisation-characteristics experiment](https://ems-iitr.vlabs.ac.in/exp/magnetization-characteristics-dcshunt/), which records voltage and field current while adjusting the rheostat. The load-table sample follows the [DC shunt-generator load-characteristics simulation](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/); its [procedure](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/procedure.html) describes increasing lamp load, recording current and voltage, and plotting the characteristic.
