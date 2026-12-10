@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+  <title id="title">Simulated load characteristic of a DC shunt generator</title>
+  <desc id="desc">Plot of ten IIT Roorkee Virtual Labs sample readings showing terminal voltage decreasing as load current rises.</desc>
+  <rect width="900" height="500" rx="18" fill="#fff"/>
+  <text x="450" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Simulated load characteristic</text>
+  <text x="450" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#64748b">IIT Roorkee Virtual Labs sample output</text>
+  <line x1="105" y1="402" x2="820" y2="402" stroke="#334155" stroke-width="3"/>
+  <line x1="105" y1="402" x2="105" y2="95" stroke="#334155" stroke-width="3"/>
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 6">
+    <line x1="105" y1="350" x2="820" y2="350"/><line x1="105" y1="298" x2="820" y2="298"/><line x1="105" y1="246" x2="820" y2="246"/><line x1="105" y1="194" x2="820" y2="194"/><line x1="105" y1="142" x2="820" y2="142"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#475569" text-anchor="end">
+    <text x="94" y="407">160</text><text x="94" y="355">170</text><text x="94" y="303">180</text><text x="94" y="251">190</text><text x="94" y="199">200</text><text x="94" y="147">210</text><text x="94" y="99">220</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#475569" text-anchor="middle">
+    <text x="105" y="424">0</text><text x="205" y="424">2</text><text x="305" y="424">4</text><text x="405" y="424">6</text><text x="505" y="424">8</text><text x="605" y="424">10</text><text x="705" y="424">12</text><text x="805" y="424">14</text>
+  </g>
+  <polyline points="165,90 245,132 265,152 285,168 380,194 455,220 510,251 615,277 655,303 740,319" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#2563eb" stroke="#fff" stroke-width="2">
+    <circle cx="165" cy="90" r="6"/><circle cx="245" cy="132" r="6"/><circle cx="265" cy="152" r="6"/><circle cx="285" cy="168" r="6"/><circle cx="380" cy="194" r="6"/><circle cx="455" cy="220" r="6"/><circle cx="510" cy="251" r="6"/><circle cx="615" cy="277" r="6"/><circle cx="655" cy="303" r="6"/><circle cx="740" cy="319" r="6"/>
+  </g>
+  <text x="460" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#0f172a">Load current, I_L (A)</text>
+  <text x="34" y="250" text-anchor="middle" transform="rotate(-90 34 250)" font-family="Arial,sans-serif" font-size="18" fill="#0f172a">Terminal voltage, V_t (V)</text>
+  <text x="450" y="489" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#b91c1c">Simulated values; use measured readings for a physical lab report.</text>
+</svg>

@@ -1,72 +1,139 @@
-# EXP-2
+# Experiment 2: OCC and Load Characteristics of a DC Shunt Generator
 
-EXPT NO: 2 OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
+## Aim
 
-Aim:
+1. Obtain the open-circuit characteristic (OCC) of a DC generator by recording generated voltage against field current at constant speed.
+2. Obtain the external load characteristic of a DC shunt generator by recording terminal voltage against load current at constant speed.
 
-To conduct load test on separately excited generators and obtain the characteristics.
+## Apparatus
 
-Apparatus Required:
+| No. | Apparatus | Use |
+| ---: | --- | --- |
+| 1 | DC shunt generator coupled to a prime mover | Test machine and drive |
+| 2 | Three-point starter and motor field rheostat | Start and control the prime mover |
+| 3 | DC voltmeter | Measure generated or terminal voltage |
+| 4 | DC ammeter(s) | Measure field and load current |
+| 5 | Generator field rheostat | Adjust field current |
+| 6 | Adjustable DC field supply, if required by the lab rig | Excite the field for the OCC test |
+| 7 | Resistive load bank or lamp bank | Apply load to the generator |
+| 8 | Tachometer and connecting leads | Check speed and complete connections |
 
-1. Voltmeter — range (0–250 V), MC type, quantity 1 (example range)
-2. Ammeter — range (0–3 A), MC type, quantity 1 (example range)
-3. Ammeter — range (0–6 A), MC type, quantity 1 (example range)
-4. Rheostat — wire-wound, quantity 1
-5. Rheostat — wire-wound, quantity 1
-6. Connecting wires — as required
+Use the voltage and current ranges printed on the lab equipment. The IIT Roorkee simulator used for the sample load table below displays 230 V voltmeters and 20 A ammeters.
 
-Fuse rating calculation for field and armature:
+## Theory
 
-No-load test:
+### Open-circuit characteristic
 
-10% of rated current (full-load current)
+The OCC is the relationship between generated voltage `E₀` and field current `I_f` while the generator runs at a fixed speed and its armature is open-circuited except for the voltmeter. Residual magnetism produces a small voltage at low field current. Voltage then rises with field current and gradually levels off as the magnetic circuit saturates.
 
-Load test:
+At constant speed, `E₀` is approximately proportional to the magnetic flux. The OCC is plotted with `I_f` on the horizontal axis and `E₀` on the vertical axis.
 
-125% of rated current (full-load current)
+### Load characteristic
 
-Precautions
+When a shunt generator supplies a load, the armature current supplies both the load and the shunt field:
 
-1. Motor-side field rheostat should be kept at minimum resistance position.
-2. Generator-side field rheostat should be kept at maximum resistance position.
-3. Starter should be in OFF position before switching on the supply.
-4. The DPST switch must be kept open.
+```text
+I_a = I_L + I_sh
+I_sh = V_t / R_sh
+E_g = V_t + I_a R_a
+```
 
-Procedure for open-circuit test
+Here `I_a` is armature current, `I_L` is load current, `I_sh` is field current, `V_t` is terminal voltage, `R_sh` is shunt-field resistance, `E_g` is generated EMF, and `R_a` is armature resistance. As load current increases, terminal voltage usually falls because of armature resistance drop and armature reaction.
 
-Procedure
+## Circuit diagrams
 
-1. Connections are made according to the circuit diagram.
-2. Start the motor with the three-point starter.
-3. Adjust the motor speed to its rated value using the motor field rheostat while the generator is disconnected from the load by DPST switch 2.
-4. Vary the generator field rheostat gradually and record the open-circuit voltage (Eo) and corresponding field current (If) up to 125% of the generator's rated voltage.
-5. Return all rheostats to their initial positions and switch off the motor using DPST switch 1.
+### Open-circuit test
 
-Procedure for Load test:
+The armature is unloaded; the voltmeter is connected across its terminals. Adjust field current gradually while maintaining rated speed.
 
-1. Connections are made according to the circuit diagram.
-2. Start the prime mover with the three-point starter and bring it to rated speed while the generator is disconnected from the load by DPST switch 2.
-3. Vary the generator field rheostat gradually until the rated voltage (Eg) is obtained.
-4. Observe the ammeter and voltmeter readings at no-load condition.
-5. Close DPST switch 2 and observe readings for different loads up to the rated current.
-6. Return the load to its initial position after recording all readings.
-7. Return all rheostats to their initial positions and switch off the motor using DPST switch 1.
+![Open-circuit characteristic test setup](diagrams/occ-setup.svg)
 
-Tabulation for Open Circuit Test:
+### Load test
 
+The shunt field and adjustable load are connected across the generator terminals. The load ammeter is in series with the load, and the voltmeter is connected across the terminals.
 
-Tabulation for Load Test:
+![DC shunt generator load-test setup](diagrams/load-setup.svg)
 
+## Procedure
 
-Model graph:
+### A. Open-circuit test
 
+1. Keep the prime-mover supply off and make the connections shown for the lab rig.
+2. Keep the generator armature open except for the voltmeter. Set the field rheostat to its prescribed starting position.
+3. Start the prime mover using its starter and bring the generator to rated speed.
+4. Record the residual/open-circuit voltage at the initial field setting.
+5. Increase field current in small steps. At each step, record `I_f` and `E₀` without changing speed.
+6. Stop before the machine or instruments exceed their rated limits. Return the controls to their initial settings before switching off.
 
-Open circuit characteristics:
+### B. Load test
 
+1. With the prime mover off, connect the shunt field and load as shown in the load-test diagram.
+2. Set the load to its minimum and set the field rheostat to the prescribed starting position.
+3. Start the prime mover and adjust it to rated speed. Set the generator terminal voltage to its rated no-load value.
+4. Increase the load in steps. At every step, record load current and terminal voltage; keep speed and field setting as directed by the lab procedure.
+5. Do not exceed the generator, load-bank, or meter ratings. Reduce the load to zero before stopping the prime mover.
 
-Load Characteristics:
+## Observations
 
+### A. Open-circuit test readings
 
-Result:
+Record the values you observe on the lab machine or approved simulator. These cells are left blank because no OCC meter readings were supplied.
 
+| Reading | Field current `I_f` (A) | Open-circuit voltage `E₀` (V) | Speed (r/min) |
+| ---: | ---: | ---: | ---: |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
+| 5 |  |  |  |
+| 6 |  |  |  |
+| 7 |  |  |  |
+| 8 |  |  |  |
+| 9 |  |  |  |
+| 10 |  |  |  |
 
+Plot `E₀` against `I_f` after entering the observations. The curve below shows the expected qualitative shape only; it is not a set of measured readings.
+
+![Qualitative OCC curve shape, not measured data](diagrams/occ-shape.svg)
+
+### B. Load-test readings from the virtual simulator
+
+The following values are the simulator's sample output for lamp settings 1–10. They are simulated data, not physical laboratory measurements. For a bench experiment, replace them with the values measured on your equipment.
+
+| Lamp setting | Load current `I_L` (A) | Terminal voltage `V_t` (V) |
+| ---: | ---: | ---: |
+| 1 | 1.2 | 220 |
+| 2 | 2.8 | 212 |
+| 3 | 3.2 | 208 |
+| 4 | 3.6 | 205 |
+| 5 | 5.5 | 200 |
+| 6 | 7.0 | 195 |
+| 7 | 8.1 | 189 |
+| 8 | 10.2 | 184 |
+| 9 | 11.0 | 179 |
+| 10 | 12.7 | 176 |
+
+![Virtual simulator load characteristic, terminal voltage versus load current](diagrams/load-characteristic.svg)
+
+Example output-power calculation at lamp setting 1:
+
+```text
+P_out = V_t × I_L = 220 × 1.2 = 264 W
+```
+
+## Precautions
+
+1. Make or change connections only with the supply switched off.
+2. Keep the starter in its OFF position before applying supply.
+3. Use the rheostat starting positions prescribed for the specific trainer.
+4. Keep generator speed steady while taking OCC and load readings.
+5. Increase field current and load gradually; do not exceed equipment ratings.
+6. Remove the load before stopping the prime mover, then return rheostats to their initial positions.
+
+## Result
+
+The load-test simulation shows terminal voltage decreasing as load current increases. Complete the OCC table with the readings from your own lab run, plot those values, and record the experimental result after checking the graph and machine conditions.
+
+## Virtual laboratory
+
+The load-table sample is from the [IIT Roorkee Virtual Labs DC shunt-generator load-characteristics simulation](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/). Its [procedure](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/procedure.html) describes increasing the lamp load, recording the current and voltage, and plotting the characteristic.

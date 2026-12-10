@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+  <title id="title">Qualitative shape of an open-circuit characteristic</title>
+  <desc id="desc">A schematic OCC rises from a residual voltage, is nearly linear at first, then flattens with magnetic saturation. It is not measured data.</desc>
+  <rect width="900" height="470" rx="18" fill="#fff"/>
+  <text x="450" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Open-circuit characteristic — qualitative shape</text>
+  <line x1="110" y1="385" x2="810" y2="385" stroke="#334155" stroke-width="3"/>
+  <line x1="110" y1="385" x2="110" y2="75" stroke="#334155" stroke-width="3"/>
+  <path d="M120 346 C205 300 280 235 365 185 C445 139 510 114 592 101 C665 90 730 87 795 86" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <line x1="110" y1="300" x2="810" y2="300" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
+  <line x1="110" y1="215" x2="810" y2="215" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
+  <line x1="110" y1="130" x2="810" y2="130" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 7"/>
+  <text x="460" y="433" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#0f172a">Field current, I_f (A)</text>
+  <text x="38" y="235" text-anchor="middle" transform="rotate(-90 38 235)" font-family="Arial,sans-serif" font-size="18" fill="#0f172a">Open-circuit voltage, E₀ (V)</text>
+  <text x="660" y="73" font-family="Arial,sans-serif" font-size="14" fill="#475569">Saturation region</text>
+  <text x="130" y="367" font-family="Arial,sans-serif" font-size="13" fill="#475569">Residual voltage</text>
+  <text x="450" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#b91c1c">Schematic only — replace with the OCC plotted from your readings.</text>
+</svg>
