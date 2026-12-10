@@ -50,11 +50,19 @@ The armature is unloaded; the voltmeter is connected across its terminals. Adjus
 
 ![Open-circuit test circuit from the example](https://github.com/user-attachments/assets/8ecc0437-aab4-430a-b591-bfd975a247a4)
 
+**Open-circuit test simulation screenshot**
+
+![IIT Roorkee Virtual Lab OCC simulation from the example](https://github.com/user-attachments/assets/44c700f0-edea-4e89-849d-8ce79831f421)
+
 ### Load test
 
 The shunt field and adjustable load are connected across the generator terminals. The load ammeter is in series with the load, and the voltmeter is connected across the terminals.
 
 ![Load-test circuit from the example](https://github.com/user-attachments/assets/75cce81a-a850-4d24-9c82-c8b16fee49a3)
+
+**Load-test simulation screenshot**
+
+![IIT Roorkee Virtual Lab load-test simulation from the example](https://github.com/user-attachments/assets/c9bf33c2-aa13-4154-b6a2-938988b45696)
 
 ## Procedure
 
@@ -146,9 +154,3 @@ The sample OCC readings show generated voltage increasing with field current. Th
 ## Virtual laboratory
 
 The OCC example follows the [IIT Roorkee Virtual Labs magnetisation-characteristics experiment](https://ems-iitr.vlabs.ac.in/exp/magnetization-characteristics-dcshunt/), which records voltage and field current while adjusting the rheostat. The load-table sample follows the [DC shunt-generator load-characteristics simulation](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/); its [procedure](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/procedure.html) describes increasing lamp load, recording current and voltage, and plotting the characteristic.
-
-The following simulation screenshots are from the linked example repository and are included as visual references.
-
-![Virtual Lab OCC simulation screenshot from the example](https://github.com/user-attachments/assets/44c700f0-edea-4e89-849d-8ce79831f421)
-
-![Virtual Lab load-test simulation screenshot from the example](https://github.com/user-attachments/assets/c9bf33c2-aa13-4154-b6a2-938988b45696)
