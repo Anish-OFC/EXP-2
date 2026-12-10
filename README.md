@@ -42,8 +42,6 @@ Here `I_a` is armature current, `I_L` is load current, `I_sh` is field current, 
 
 ## Circuit diagrams
 
-The reference screenshots below are from the [provided EXP-2 example repository](https://github.com/aathish-16/EXP-2). Its screenshots may use different readings; the sample tables and graphs in this report remain based on the values stated here.
-
 ### Open-circuit test
 
 The armature is unloaded; the voltmeter is connected across its terminals. Adjust field current gradually while maintaining rated speed.
@@ -151,6 +149,3 @@ P_out = V_t × I_L = 220 × 1.2 = 264 W
 
 The sample OCC readings show generated voltage increasing with field current. The load-test simulation shows terminal voltage decreasing as load current increases. These tables contain simulator reference values; use actual machine readings when reporting a physical lab run.
 
-## Virtual laboratory
-
-The OCC example follows the [IIT Roorkee Virtual Labs magnetisation-characteristics experiment](https://ems-iitr.vlabs.ac.in/exp/magnetization-characteristics-dcshunt/), which records voltage and field current while adjusting the rheostat. The load-table sample follows the [DC shunt-generator load-characteristics simulation](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/); its [procedure](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/procedure.html) describes increasing lamp load, recording current and voltage, and plotting the characteristic.
