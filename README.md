@@ -42,17 +42,19 @@ Here `I_a` is armature current, `I_L` is load current, `I_sh` is field current, 
 
 ## Circuit diagrams
 
+The reference screenshots below are from the [provided EXP-2 example repository](https://github.com/aathish-16/EXP-2). Its screenshots may use different readings; the sample tables and graphs in this report remain based on the values stated here.
+
 ### Open-circuit test
 
 The armature is unloaded; the voltmeter is connected across its terminals. Adjust field current gradually while maintaining rated speed.
 
-![Open-circuit characteristic test setup](diagrams/occ-setup.svg)
+![Open-circuit test circuit from the example](https://github.com/user-attachments/assets/8ecc0437-aab4-430a-b591-bfd975a247a4)
 
 ### Load test
 
 The shunt field and adjustable load are connected across the generator terminals. The load ammeter is in series with the load, and the voltmeter is connected across the terminals.
 
-![DC shunt generator load-test setup](diagrams/load-setup.svg)
+![Load-test circuit from the example](https://github.com/user-attachments/assets/75cce81a-a850-4d24-9c82-c8b16fee49a3)
 
 ## Procedure
 
@@ -95,6 +97,10 @@ Plot `E₀` against `I_f`. The graph below uses the simulated reference values i
 
 ![OCC graph from the sample virtual-lab readings](diagrams/occ-shape.svg)
 
+![OCC tabulation screenshot from the example repository](https://github.com/user-attachments/assets/ce5d8bec-81a7-4184-90ec-690e5330c250)
+
+![OCC model graph screenshot from the example repository](https://github.com/user-attachments/assets/b105b8eb-058f-40e9-ad60-f112a4084a48)
+
 ### B. Load-test readings from the virtual simulator
 
 The following values are the simulator's sample output for lamp settings 1–10. They are simulated data, not physical laboratory measurements. For a bench experiment, replace them with the values measured on your equipment.
@@ -113,6 +119,10 @@ The following values are the simulator's sample output for lamp settings 1–10.
 | 10 | 12.7 | 176 |
 
 ![Virtual simulator load characteristic, terminal voltage versus load current](diagrams/load-characteristic.svg)
+
+![Load-test tabulation screenshot from the example repository](https://github.com/user-attachments/assets/f4eea13a-0f5a-4499-a7cd-61be5b7a0cd8)
+
+![Load-characteristic graph screenshot from the example repository](https://github.com/user-attachments/assets/2a07c362-fd12-436e-b069-307dd5b2fb33)
 
 Example output-power calculation at lamp setting 1:
 
@@ -136,3 +146,9 @@ The sample OCC readings show generated voltage increasing with field current. Th
 ## Virtual laboratory
 
 The OCC example follows the [IIT Roorkee Virtual Labs magnetisation-characteristics experiment](https://ems-iitr.vlabs.ac.in/exp/magnetization-characteristics-dcshunt/), which records voltage and field current while adjusting the rheostat. The load-table sample follows the [DC shunt-generator load-characteristics simulation](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/); its [procedure](https://ems-iitr.vlabs.ac.in/exp/load-characteristics-dc-shunt/procedure.html) describes increasing lamp load, recording current and voltage, and plotting the characteristic.
+
+The following simulation screenshots are from the linked example repository and are included as visual references.
+
+![Virtual Lab OCC simulation screenshot from the example](https://github.com/user-attachments/assets/44c700f0-edea-4e89-849d-8ce79831f421)
+
+![Virtual Lab load-test simulation screenshot from the example](https://github.com/user-attachments/assets/c9bf33c2-aa13-4154-b6a2-938988b45696)
